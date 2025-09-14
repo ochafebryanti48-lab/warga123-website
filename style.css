@@ -1,0 +1,103 @@
+/* Reset margin & padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, rgba(128,0,0,0.7), rgba(255,204,0,0.7)),
+              url('untuk-link.jpg') no-repeat center center fixed;
+  background-size: cover;
+  background-attachment: fixed;
+  color: #ffd700;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: rgba(128, 0, 0, 0.75);
+  padding: 30px 20px 40px 20px;
+  border-radius: 15px;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.7);
+  position: relative;
+  text-align: center;
+}
+
+.container img.model {
+  width: 180px;
+  height: auto;
+  display: block;
+  margin: 0 auto -10px auto;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+h1 {
+  font-size: 1.8rem;
+  font-weight: 900;
+  text-shadow: 0 0 5px #800000, 0 0 10px #ffd700;
+  margin-bottom: 5px;
+}
+
+h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-shadow: 0 0 3px #800000, 0 0 6px #ffd700;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 12px 0;
+  margin: 10px 0;
+  font-weight: 700;
+  font-size: 1rem;
+  border: 2px solid;
+  border-image-slice: 1;
+  border-image-source: linear-gradient(to right, #800000, #ffd700);
+  background: transparent;
+  color: #ffd700;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  box-shadow: 0 0 10px #80000055;
+}
+
+.btn:hover {
+  background-color: #ffd700;
+  color: #800000;
+  box-shadow: 0 0 15px #ffd700;
+}
+
+/* Container hex shape (optional) */
+.hex-container {
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 180px;
+  opacity: 0.15;
+  background: linear-gradient(90deg, #800000, #ffd700);
+  clip-path: polygon(
+    25% 0%, 75% 0%,
+    100% 50%,
+    75% 100%, 25% 100%,
+    0% 50%
+  );
+  z-index: 0;
+  pointer-events: none;
+}
+
+.container > a.btn {
+  position: relative;
+  z-index: 2;
+}
